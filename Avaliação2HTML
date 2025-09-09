@@ -1,0 +1,30 @@
+<section>
+    <ha>sobre mim</h2> 
+ <p>Ola! sou Ana Jéssica,sou uma pessoa calmae adoro desenhar.Meus interesses são em arte e culturas.este site é um pedacinho da minha história.</p>
+ <img src="sua-foto.jpg"alt="foto de Ana Jéssica">  
+ </section>
+ 
+ </section>  
+ <h2><galeria/h2> 
+ <div class="galeria">   
+  <img src="foto1.jpg"alta="viagem"> 
+<img src="foto2.jpg"alta="projeto">
+<img src="foto3.jpg"alta="natureza">  
+ </div> 
+</section>
+                                   
+ <section>  
+  <h2>contatos</h2>
+  <p>você pode me encntrar nas redes sociais ou enviar uma mensagem:</ps
+  <ul>  
+<li><a href="https://Instagram.com/_Jessica_zhx"target="_blank">Instagram</a></ li>
+ <li><a href=" mailto: anajessica2599@gmail.com"<email<>/ li>
+</ ul>
+</section
+
+<footer>  
+<p>feito com dedicação Ana Jéssica
+</footer>
+                                                
+</body>
+</ html>
